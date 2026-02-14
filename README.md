@@ -1,0 +1,1 @@
+# full-bases.-base-10-to-all-
